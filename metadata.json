@@ -1,0 +1,6 @@
+{
+  "name": "আল-আমিন — প্রিমিয়াম ইসলামিক স্টোর",
+  "description": "খাঁটি ইসলামিক পণ্য, তুর্কি জায়নামাজ ও তসবিহ, আতর, পবিত্র কুরআন, মধু, খেজুর, জাফরান এবং ইসলামিক উপহার সামগ্রীর বিশ্বস্ত অনলাইন স্টোর।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

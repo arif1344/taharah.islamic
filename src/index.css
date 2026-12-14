@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hind Siliguri", system-ui, -apple-system, sans-serif;
+  --font-display: "Noto Serif Bengali", Georgia, serif;
+  --color-navy-950: #071422;
+  --color-navy-900: #0B1E33;
+  --color-navy-800: #132B47;
+  --color-gold-600: #A67C23;
+  --color-gold-500: #C89B3C;
+  --color-gold-400: #DFB75B;
+  --color-cream-50: #F9F8F4;
+  --color-cream-100: #F2EFE7;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
