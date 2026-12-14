@@ -1,6 +1,6 @@
 import { Category, Product } from '../types';
 
-export const HERO_BANNER_IMAGE = '/src/assets/images/hero_islamic_banner_1796124812881.jpg';
+export const HERO_BANNER_IMAGE = '/src/assets/images/taharah log.jpg';
 export const PROMO_BANNER_IMAGE = '/src/assets/images/promo_islamic_gifts_1796124813327.jpg';
 
 export const CATEGORIES: Category[] = [
