@@ -40,17 +40,10 @@ export const Header: React.FC<HeaderProps> = ({
             className="flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C89B3C] rounded-md px-1 py-1"
           >
             <span className="w-8 h-8 rounded-lg bg-[#0B1E33] text-[#DFB75B] flex items-center justify-center shrink-0">
-              <svg viewBox="0 0 24 24" className="w-5 h-5" fill="none" aria-hidden="true">
-                <path
-                  d="M12 2L14.6 6.8L19.8 6.8L17.2 11.4L20 16L14.6 16.6L12 21.4L9.4 16.6L4 16L6.8 11.4L4.2 6.8L9.4 6.8L12 2Z"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                />
-                <circle cx="12" cy="11.6" r="2.6" fill="currentColor" />
-              </svg>
+              @
             </span>
             <span className="font-display text-xl font-bold tracking-tight text-[#0B1E33] whitespace-nowrap shrink-0">
-           123 TAHARAH - তাহারাত (পবিত্রতা)
+           1234 TAHARAH - তাহারাত (পবিত্রতা)
             </span>
           </button>
 
