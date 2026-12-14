@@ -40,10 +40,13 @@ export const Header: React.FC<HeaderProps> = ({
             className="flex items-center gap-2.5 text-left whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C89B3C] rounded-md px-1 py-1"
           >
             <span className="w-8 h-8 rounded-lg bg-[#0B1E33] text-[#DFB75B] flex items-center justify-center shrink-0">
-              @
+              <img
+              src="/src/assets/images/taharah log top.jpg"
+              alt="তাহারা(Taharah) ইসলামিক"
+               />
             </span>
             <span className="font-display text-xl font-bold tracking-tight text-[#0B1E33] whitespace-nowrap shrink-0">
-           1234 TAHARAH - তাহারাত (পবিত্রতা)
+            TAHARAH - তাহারাত (পবিত্রতা)
             </span>
           </button>
 
