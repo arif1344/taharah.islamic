@@ -50,7 +50,7 @@ export const Header: React.FC<HeaderProps> = ({
               </svg>
             </span>
             <span className="font-display text-xl font-bold tracking-tight text-[#0B1E33] whitespace-nowrap shrink-0">
-            TAHARAH - তাহারাত (পবিত্রতা)
+           123 TAHARAH - তাহারাত (পবিত্রতা)
             </span>
           </button>
 
